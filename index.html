@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tədqiqat Metodları - Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Category Selection Screen -->
+    <div id="category-screen" class="category-container">
+        <h1 class="category-title">📚 Mövzu Seçin</h1>
+        <p class="category-subtitle">Hansı mövzuda sınaq vermək istəyirsiniz?</p>
+        <div id="category-grid" class="category-grid"></div>
+    </div>
+
+    <!-- Quiz Screen (Initially Hidden) -->
+    <div id="quiz-screen" class="hidden">
+        <div class="container">
+            <header class="header">
+                <button id="back-btn" class="back-btn">← Geri</button>
+                <div class="stats">
+                    <span id="question-count">Sual: 0/0</span>
+                    <span id="score">Düzgün: 0</span>
+                </div>
+            </header>
+
+            <main class="quiz-card">
+                <h2 id="question-text">Sual yüklənir...</h2>
+                <div id="options-container" class="options-grid"></div>
+                <button id="next-btn" class="hidden">Növbəti Sual</button>
+            </main>
+
+            <section id="notebook-area" class="hidden">
+                <h2>Səhv Cavablarınız</h2>
+                <div id="notes-list">
+                    <!-- Incorrect answers will appear here -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

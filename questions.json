@@ -1,0 +1,1030 @@
+[
+  {
+    "question": "Ədədi ortası ən böyük olan sıra hansıdır?",
+    "answer": "34 .60.75.55"
+  },
+  {
+    "question": "Kiçikdən böyüyə doğru düzülmüş sırada ortada duran ədədi təsviri statistikada necə adlanır?",
+    "answer": "Median"
+  },
+  {
+    "question": "Kodlama ilə bağlı qeyd olunanlardan hansı fikir doğrudur?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Hansı bənddə zaman ərzində dəyişəndə baş vərən dəyişməni göstərir?",
+    "answer": "Heç biri"
+  },
+  {
+    "question": "Məlumatların analizi prosesinin birinci mərhələsi hansıdır?",
+    "answer": "Məlumata ilkin baxış"
+  },
+  {
+    "question": "Məlumat analizində mənalı hissələrin adlanması prosesi məzmun analizində hansı konsepsiya ilə ifadə olunur?",
+    "answer": "Kodlaşdırma"
+  },
+  {
+    "question": "........kəmiyyət tədqiqat metodunun əsas anlayışlarından biridir?",
+    "answer": "Etibarlılıq"
+  },
+  {
+    "question": "Birdən çox məlumat toplama metodundan birlikdə istifadə yanaşması necə adlanır?",
+    "answer": "Məlumat müxtəlifliyi"
+  },
+  {
+    "question": "“7, 11, 23, 11, 7, 22, 29, 11, 17, 42” məlumat çoxluğunun modası qeyd olunanlardan hansıdır?",
+    "answer": "11"
+  },
+  {
+    "question": "Xülasə şəklində təqdim etmək və yenidən təşkil etmək üçün izləniləcək son addım hansıdır?",
+    "answer": "Məlumat analizi"
+  },
+  {
+    "question": "OSI və OSIR neçənci ildə birləşib Tədqiqat Bütövlüyü Ofisi yaratdı?",
+    "answer": "1992"
+  },
+  {
+    "question": "Tədqiqat Etikası üzrə Amerika hökumətinin 1-ci təşkilatinin qısa adı necədir?",
+    "answer": "OSİ"
+  },
+  {
+    "question": "Tədqiqat Etikası üzrə Amerika hökumətinin 2-ci təşkilatinin qısa adı necədir?",
+    "answer": "OSİR"
+  },
+  {
+    "question": "Tədqiqat Etikası üzrə Amerika hökumətinin 2-ci təşkilatinin adı nədir?",
+    "answer": "Elmi İnteqrasiya Təminatı Ofisi - Office of Scientific Integrity Review"
+  },
+  {
+    "question": "Avropa Birliyinin Elm, Mühəndislik və İctimai Siyasət Komitəsi neçənci ildən fəaliyyətdədir?",
+    "answer": "1989"
+  },
+  {
+    "question": "Avropa Birliyinin Elm, Mühəndislik və İctimai Siyasət Komitəsi qısaca necə adlnır?",
+    "answer": "COSEPUP"
+  },
+  {
+    "question": "Tədqiqat Etikası üzrə Amerika hökumətinin 1-ci təşkilatinin adı nədir?",
+    "answer": "Elmi Dürüstlük Ofisi (Office of Scientific Integrity)"
+  },
+  {
+    "question": "Helsinki Bəyannaməsi nə ilə bağlıdır?",
+    "answer": "İnsanlar üzərində bio-tibbi tədqiqatların beynəlxalq etik qaydaları (International Ethical Guidelines for Biomedical Research Involving Human Subjects) və"
+  },
+  {
+    "question": "Nasistlərin apardığı tibbi araşdırmalara cavab olaraq etik qaydalar necə adlanıb?",
+    "answer": "Nurenberg qaydalar"
+  },
+  {
+    "question": "Nasistlərin apardığı tibbi araşdırmalara cavab olaraq neçənci ildə etik qaydalar hazırlanıb?",
+    "answer": "1947"
+  },
+  {
+    "question": "Göstərilənlərdən hansı Robert Kinq Mertonun mənəvi prinsiplərinə aiddir:",
+    "answer": "Benjamin Barberin mənəvi prinsiplərindən biridir: ( 26 eyni)"
+  },
+  {
+    "question": "Benjamin Barber neçə mənəvi prinsip əlavə edib?",
+    "answer": "2"
+  },
+  {
+    "question": "Robert Kinq Merton elmdə neçə mənəvi prinsipə riayət olunmasını vacib hesab edirdi?",
+    "answer": "4"
+  },
+  {
+    "question": "Tədqiqatın əvvəlində şəxslərə minnətdarlığın bildirilməsi..........",
+    "answer": "Elm etikasının ünsürlərindən biridir"
+  },
+  {
+    "question": "Materiallarla təminatda iştirak tədqiqata həmmüəlliflik hüququnu qazanmaq üçün yetərlidirmi?",
+    "answer": "Yetərli deyil"
+  },
+  {
+    "question": "Texniki dəstəyin göstərilməsi həmmüəlliflik hüququnu qazanmaq üçün yetərsizdirmi?",
+    "answer": "Bəli"
+  },
+  {
+    "question": "Tədqiqata texniki dəstəyin göstərilməsi həmmüəlliflik hüququnu qazanmaq üçün yetərlidirmi?",
+    "answer": "Yetərli deyil"
+  },
+  {
+    "question": "Tədqiqatın maliyyələşdirilməsi həmmüəlliflik hüququnu qazanmaq üçün yetərlidirmi?",
+    "answer": "Yetərli deyil"
+  },
+  {
+    "question": "Tədqiqatın konsepsiyasında Harvard Universiyteti tələblərindən biridir:",
+    "answer": "tədqiqat hesabatında (məqalədə, dissertasiyada və s.) hər bir həmmüəllifin intelektual payı (tədqiqatın konsepsiyasında, strukturunda, nəticələrdə və ya onların interpretasiyasında) dəqiq göstərilməlidir."
+  },
+  {
+    "question": "Müşahidə metodunun zəif cəhəti qeyd olunanlardan hansıdır?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Uğurlu fokus qrupunun yaradılması üçün əsasşərtlər aşağıda qeyd olunanlardan hansıdır?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Gizli müşahidəni tədqiqatçını başqa məlumat toplama metodlarından riskli edən amil nədir?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Keyfiyyət tədqiqatının ilk xüsusiyyəti hansıdır?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Keyfiyyət araşdırmalarının əhəmiyyətinin artmasının səbəblərinə aid oan bənd hansıdır?",
+    "answer": "Keyfiyyət araşdırmaları daha ucuz başa gəlir"
+  },
+  {
+    "question": "İstənilən məlumatı iddia edən şəxsin vəziyyətindən asılı olmayaraq qiymətləndirilmə hansı etik prinsiplərə aiddir?",
+    "answer": "Obyektivlik"
+  },
+  {
+    "question": "Tədqiqat hesabatının hazırlanmasında aydınlıq tələbinin məzmunu hansı bənddə göstərimişdir?",
+    "answer": "Yazıda məntiq qanunlarına məntiqi ardıcıllığa riayət edilməsi"
+  },
+  {
+    "question": "Tədqiqat hesabatının yazılmasında riayət edilməli oan təəbərə aid olmayan bənd hansıdır?",
+    "answer": "Zənginlik"
+  },
+  {
+    "question": "Hansı fikir yaxşı tərtib olunmuş akademik yazının xüsusiyyətini özündə əks etdirmir?",
+    "answer": "-  Çox müəllifli olması"
+  },
+  {
+    "question": "Planlaşdırılmış effektiv yazı göstərilən hansı xüsusiyyətləri özündə cəmləşdirir?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Tədqiqat hesabatının yazılmasında hansı tələblərə riayət olunması tövsiyyə edilir?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Tədqiqatın metod bölməsi ilə bağlı aşağıdakı hansı fikir doğru deyil?",
+    "answer": "Tədqiqatın reallaşması üçun Hipotezlərin müəyyənləşdirilməsi"
+  },
+  {
+    "question": "Xülasədə aşağıdakı məlumatların hansının göstəriməsinə ehtiyac yoxdur?",
+    "answer": "Hansı müəlliflərin nəticələrinden istifadə edilmişdir"
+  },
+  {
+    "question": "Tədqiqat hesabatının vacib hissələrinə aid olmayanı hansıdır?",
+    "answer": "Təqvim plan"
+  },
+  {
+    "question": "Göstərilən hansı xüsusiyyət \"Beyin fırtınası\" ilə bağlı deyil?",
+    "answer": "Digər müəlliflərlə birgə fəaliyyeti hədəfləməkdədir"
+  },
+  {
+    "question": "Akademik yazı ilə tədqiqatçı hansı bacarıqları əldə edir?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Akademik yazı formatlarının xüsusiyyətləri ilə bağlı əks olunan fikirlərdən hansı doğru deyil?",
+    "answer": "Nəticə hissəyə ehtiyac duyulmur"
+  },
+  {
+    "question": "Orfoqrafiya, üslub və qrammatika qaydalarını gözləməyə o qədər də ehtiyac olmayan yazı növü hansıdır?",
+    "answer": "Şəxsi məzmunlu yanaşma"
+  },
+  {
+    "question": "Akademik yazı ilə şəxsi məzmunlu yazışmanın əsas fərqi nədən ibarətdir?",
+    "answer": "Konkret yazı strukturu tələb olunmur"
+  },
+  {
+    "question": "Asan nümunə kütləsi ilə bağlı aşağıdakı fikirlərdən hansı doğru deyil?",
+    "answer": "Hər kəs qoşula bilməz"
+  },
+  {
+    "question": "Hansı əsas kütlədəki işçilərin sayı nümunə kütləsinin böyüklüyünə bölünür və buradan K meyarı alınır?",
+    "answer": "Sistematik nümunə kütləsi"
+  },
+  {
+    "question": "Nümunə kütləsinin seçilməsinin qeyri-ehtimallı üsullarına aid olan bənd hansıdır?",
+    "answer": "Kvota seçmə üsulu"
+  },
+  {
+    "question": "Hansı nümunə kütləsinin ehtimallara əsaslanan seçmə metodudur?",
+    "answer": "Sistematik nümune kütləsi"
+  },
+  {
+    "question": "Nümunə kütləsinin dizayn prosesinə aid olmayan bənd hansıdır?",
+    "answer": "Hipotezininn müəyyən edilməsi"
+  },
+  {
+    "question": "Nümunə kütləsinin seçimində aşağıdakı meyarlardan hansının istifadə edilməsi tövsiyyə olunmur?",
+    "answer": "Qısa ifadə edilməsi imkanı"
+  },
+  {
+    "question": "Məhdudiyyətlər qoyulmadan müəyyən olunan əsas kütlə necə adlanır?",
+    "answer": "İdeal kütlə"
+  },
+  {
+    "question": "Tədqiqatçının qabiliyyətləri və imkanları kimi meyarlarla məhdudlaşan əsas kütlə hansıdır?",
+    "answer": "Real kütlə"
+  },
+  {
+    "question": "Əsas kütlənin düzgün müəyyən edilməsi nə üçün əhəmiyyətlidir?",
+    "answer": "Əsas keyfiyyət meyarlarından biridir"
+  },
+  {
+    "question": "Nümunə kütləsinin “reprezentativliyi” dedikdə nə başa düşülür?",
+    "answer": "Əsas kütləni təmsil etmək gücü"
+  },
+  {
+    "question": "Əsas kütlə ilə bağlı qeyd olunan hansı fikir doğru deyil?",
+    "answer": "Yalnız 1 növü mövcuddur"
+  },
+  {
+    "question": "Nümunə ölçüsünə təsir edən amillərə aşağıdakılardan hansıları aid edə bilərik?",
+    "answer": "Hamısını"
+  },
+  {
+    "question": "Əldə edilən məlumatların doğruluğunu təmin etmək üçün aşağıdakı hansı şərtlərə riayət etmək lazımdır?",
+    "answer": "Hamısını"
+  },
+  {
+    "question": "Kateqoriyalı şkala ilə bağlı qeyd olunan hansı fikir doğru deyil?",
+    "answer": "Cüt şkalaya aiddir"
+  },
+  {
+    "question": "Göstərilən nümunə hansı şkalaya aiddir? Məhsul alarkən bu xüsusiyyətlərdən hansı daha əhəmiyyətlidir?",
+    "answer": "2li müqayisəli şkala"
+  },
+  {
+    "question": "Təsadüfi xətanın xüsusiyyətlərinə aid olmayan bənd hansıdır?",
+    "answer": "Topladığımız məlumat ölçmək istədiyimiz anlayışı əks etdirmədikde sistematik səhv baş verir"
+  },
+  {
+    "question": "Ölçmənin etibarlılığı ilə bağlı hansı fikir doğru qeyd olunmamışdır?",
+    "answer": "Fərqli şərtlərdə fərqli nəticə verirsə etibarlıdır"
+  },
+  {
+    "question": "Tədqiqat üçün ən keyfiyyətli informasiya bazasını formalaşdırmağa imkan verən ölçmə səviyyəsi hansıdır?",
+    "answer": "Nisbi"
+  },
+  {
+    "question": "Ordinal ölçməsinin xüsusiyyətlərinə aid olmayan bənd hansıdır?",
+    "answer": "Seçmə amillərində vaciblik dərəcəsinin ortadan qalxması"
+  },
+  {
+    "question": "Hansı ölçmə səviyyəsinə aiddir?",
+    "answer": "Nominal"
+  },
+  {
+    "question": "Tədqiqat metodları kontekstində mövcud olan ölçmə növlərinə aid olmayan bənd hansıdır?",
+    "answer": "Kateqoriyalı"
+  },
+  {
+    "question": "Təbii müşahidənin xüsusiyyətlərinə aid olmayan bənd hansıdır?",
+    "answer": "Tədqiqatçı müşahidə olunacaq vəziyyət yaradır ve subyektlərə etməli olduqları işi izah edir"
+  },
+  {
+    "question": "Ümumi bir sahədə olan məlumatları açıqlamaq müsahibənin hansı növünə aiddir?",
+    "answer": "Qeyri- rəsmi müsahibələr"
+  },
+  {
+    "question": "Müsahibənin üstün cəhətərin aid olmayan bənd hansıdır?",
+    "answer": "Vaxt azlığı"
+  },
+  {
+    "question": "Müsahibə metodunun ən zəif tərəfi nədir?",
+    "answer": "Subyektivliyin ve qərəzin yüksəlməsi ehtimalı"
+  },
+  {
+    "question": "Mövcud Məlumatların mənfi cəhətlərinə aid olan bənd hansıdır?",
+    "answer": "Hamısına aiddir"
+  },
+  {
+    "question": "Xarici məlumat mənbələri ilə bağlı qeyd olunan fikirdən hansı doğru deyil?",
+    "answer": "İstənilən mövzu üzre istifadəyə tam yararlı olurlar"
+  },
+  {
+    "question": "Təşkiatın daxili məumat mənbələrinə hansı aid deyil?",
+    "answer": "Beynəlxalq internet resursları"
+  },
+  {
+    "question": "Mövcud məlumatların etibarlılığını yoxlamaq üçün cavablandırılmalı olan suallara aid olmayan bənd hasıdır?",
+    "answer": "İlin məlumatların toplanmasının dəstəklənməsi"
+  },
+  {
+    "question": "Mövcud məlumatların mənfi cəhətinə aid olmayan bənd hansıdır?",
+    "answer": "Bir qayda olaraq yeni məlumatlardır"
+  },
+  {
+    "question": "Tədqiqat planında cavabandırılması zəruri olmayan sual hansıdır?",
+    "answer": "Hansı nəşriyyatda dərc olunacaq"
+  },
+  {
+    "question": "İlkin məlumatların üstün cəhətlərindən biri doğru qeyd olunmamışdır?",
+    "answer": "Məlumat rəqiblərdən gizlin saxlanılır"
+  },
+  {
+    "question": "Məlumat mənbələri ilə bağlı qeyd olunan fikirlərdən hansı doğru deyildir?",
+    "answer": "Yalnız 1 metoddan istifade etməlidi"
+  },
+  {
+    "question": "Mənbələrin hazırlanması zamanı ən çox hansı məqamlara diqqət etmək lazımdır?",
+    "answer": "Hamısına"
+  },
+  {
+    "question": "Tənqidi mənbə araşdırması ilə bağlı aşağıdakı fikirlərdən hansı doğru deyil?",
+    "answer": "Yalnız doktorantura mərhələsində başlanılır"
+  },
+  {
+    "question": "Keşfedici araşdırmalar dedikdə qeyd olunan fikirlərdən hansı başa düşülməkdədir?",
+    "answer": "Mənbələrin ətraflı araşdırılması müzakirə aparılması"
+  },
+  {
+    "question": "Eksperimental tədqiqatla bağlı qeyd olunan fikirlərdən hansı doğru deyildir?",
+    "answer": "Nəticəsi empirik şəkildə sınanmaya bilər"
+  },
+  {
+    "question": "Şərhi yanaşma ilə bağlı hansı fikir doğrudur?",
+    "answer": "İnsanların həqiqətləri anlamağa çalışması"
+  },
+  {
+    "question": "Hipotezin növləri ilə bağlı hansı fikir doğru deyildir?",
+    "answer": "Mütleq doğrulanmalıdır"
+  },
+  {
+    "question": "Hipotezin xüsusiyyətləri hansı bənddə doğru qeyd olunmuşdur?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Hipotezlə bağlı qeyd olunan fikirlərdən hansı doğru deyilir?",
+    "answer": "Arqumentlə əsaslandırılmasına və sınaqdan keçirilməsinə ehtiyac duyulmaması"
+  },
+  {
+    "question": "Mənbələrin araşdırılması üçün ümümi yanaşmalardan hansı doğru deyil?",
+    "answer": "Müzakirəyə ehtiyac duyulmadan Metodun qəbul edilməsi"
+  },
+  {
+    "question": "Ədəbiyyatın nəzərdən keçirilməsi ilə bağlı qeyd olunan fikirlərdən hansı doğru deyil?",
+    "answer": "Elmi tənqidi inkar edir"
+  },
+  {
+    "question": "Aşağıda qeyd olunlardan hansı problemin həll edilməsi üçün istifadə edilmiş yanaşmalar barədə təsəvvürü formalaşdırır?",
+    "answer": "Tədqiqat strategiyası"
+  },
+  {
+    "question": "Ədəbiyyat araşdırmasının əsas məqsədi nədir?",
+    "answer": "Məlumat əldə etmək"
+  },
+  {
+    "question": "Tədqiqat təklifinin məzmununa aid olan bənd hansıdır?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Tədqiqatın məqsədini ifadə edərkən istifadə olunması tövsiyyə edilməyən bənd hansıdır?",
+    "answer": "Nəzəriyyənin təsdiqi və ya inkarı üçün yeni faktlar tapmaq"
+  },
+  {
+    "question": "Tədqiqat mövzusunun müəyyənləşdirilməsi zamanı yoxlama sualları siyahısına daxil olmayan bənd hansıdır?",
+    "answer": "Ahəng qanuna riayət olunur mu"
+  },
+  {
+    "question": "Tədqiqatın keyfiyyət meyarlarına aid olmayan bənd hansıdır?",
+    "answer": "Tədqiqatçının qabiliyyət ve imkanlarının uyğunluqu"
+  },
+  {
+    "question": "Tədqiqat mövzusunun dəqiqləşdirilməsində istifadə olunan meyarlara aid olan bənd hansıdır?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Tədqiqat mövzusunun müəyyən ediməsində tədqiqatçının hansı xüsusiyyəti əhəmiyyət kəsb edir?",
+    "answer": "Tədqiqatçının elmi maraq dairəsi"
+  },
+  {
+    "question": "Sistemli məlumat toplama və analiz prosesi elmdə necə adlanır?",
+    "answer": "Tədqiqat aparmaq"
+  },
+  {
+    "question": "Tədqiqat prosesində öndə gələn mərhələ hansı bənddə göstərilmişdir?",
+    "answer": "Məqsədin müəyyənləşdirilməsi"
+  },
+  {
+    "question": "Elmi tədqiqatın təsnifat əamətlərinə aid omayan bənd hansıdır?",
+    "answer": "Aktuallığına görə"
+  },
+  {
+    "question": "Tədqiqat metodu seçimində cavablandırılacaq suallara aid olmayan bənd hansıdır?",
+    "answer": "Məlumatları hardan tapacaqsız"
+  },
+  {
+    "question": "Hansı bənddə tədqiqatçının motivasiyası doğru qeyd olunmamışdır?",
+    "answer": "Həll olunmamış elm problemlerinin həllindəki çətinliklərlə üzləşmək arzusu"
+  },
+  {
+    "question": "Deduksiya hansı elmi xüsusiyyətləri özündə cəmləşdirir?",
+    "answer": "Ümumidən xüsusiyə aparılır"
+  },
+  {
+    "question": "Tədqiqat prosesi ilə bağlı qeyd olunan fikirlərdən hansı doğru deyil?",
+    "answer": "Kəmiyyətin keyfiyyətə çevrilməsi prosesidir"
+  },
+  {
+    "question": "Subyektivizm ilə bağlı qeyd olunan fikirlərdən biri doğru deyildir?",
+    "answer": "Gərçəklik obyektiv varlıqdır sosial aktyor olan insandan müstəqildir"
+  },
+  {
+    "question": "İnduksiya metodunun müəllifi aşağıda adları qeyd olunanlardan kim hesab olunmaqdadır?",
+    "answer": "Aristotel"
+  },
+  {
+    "question": "Post-Pozitivist elmi yanaşmanın xüsusiyyətlərindən hansı doğru qeyd olunmamışdır?",
+    "answer": "Elmi nəzəriyyənin əsas fərziyyələri empirik şəkildə sınananmaya bilər"
+  },
+  {
+    "question": "Pozitivist elmin əsas fərziyyələri ilə bağlı qeyd olunan fikirlərdən hansı doğru deyildir?",
+    "answer": "Təkliflərin tutarlı arqumentlərlə əsaslandırılmasına  və sınaqdan keçirilməməsi"
+  },
+  {
+    "question": "Karl Popper`ın Yanlışlıq prinsipinin fokuslandığı əsas fikir qeyd olunanlardan hansıdır?",
+    "answer": "Elm həqiqətlər barədə məlumatların toplanması ilə deyil, yanlışların aradan qaldırılması ilə inkişaf edir"
+  },
+  {
+    "question": "Sosial elmər ilə bağlı qeyd olunan fikirlərdən hansı doğru deyildir?",
+    "answer": "Təkliflərin tutarlı arqumentlərlə əsaslandırılmasına və sınaqdan keçirilməsinə ehtiyac duyulmaması"
+  },
+  {
+    "question": "Sosial elmlərin inkişafı hansı əsrə uyğun gəlməkdədir?",
+    "answer": "XVIII"
+  },
+  {
+    "question": "Elm tarixinin diqqətini yönəltdiyi məqamlardan biri doğru qeyd olunmamışdır?",
+    "answer": "Əldə edilmiş nəticələrin müxtəlifliyini qoruyub saxlamaq"
+  },
+  {
+    "question": "Elm sahələrinin cavab verməli olduğu meyarlardan hansı fikir doğru deyildir?",
+    "answer": "Elm tənqidi inkar edir"
+  },
+  {
+    "question": "Elm tarixinin diqqət göstərdiyi məqamlar ilə bağlı qeyd olunan fikirlərdən hansı doğrudur?",
+    "answer": "Hamısı"
+  },
+  {
+    "question": "Elmin mahiyyəti ilə bağlı qeyd olunan fikirlərdən hansı doğrudur?",
+    "answer": "Elmi bilik insanlarda gerçəklik barədə etibarlı təsəvvürləri formalaşdıra bilən institutdur."
+  },
+  {
+    "question": "Faktor analizindən sonra qurulmuş faktorların daha yüksək ranqlı göstərilməsinin səbəbi?",
+    "answer": "Yüksək yüklərə malik olması"
+  },
+  {
+    "question": "Factor scores nəyə əsasən yaradılır?",
+    "answer": "Faktor yükləri + dəyişən dəyərləri"
+  },
+  {
+    "question": "Maddələrin çox korrelyasiyalı olması hansı problemi yarada bilər?",
+    "answer": "Multikollinear"
+  },
+  {
+    "question": "Dəyişənlərin sayının artması KMO-ya necə təsir edir?",
+    "answer": "Artıra bilər"
+  },
+  {
+    "question": "Nümunə sayı çox olduqda KMO necə dəyişir?",
+    "answer": "Arta bilər"
+  },
+  {
+    "question": "Faktor yükləri ilə kommunallıq arasında əlaqə?",
+    "answer": "Kommunallıq yüklərin kvadratlarının cəmidir"
+  },
+  {
+    "question": "Kaiser normalizasiya nə üçündür?",
+    "answer": "Rotasiyanın sabitliyini artırmaq"
+  },
+  {
+    "question": "Oblique rotasiyada faktorlar necə olur?",
+    "answer": "Korrelyasiyalı ola bilər"
+  },
+  {
+    "question": "Ortoqonal rotasiyada faktorlar necə olur?",
+    "answer": "Bir-birindən asılı deyil"
+  },
+  {
+    "question": "SPSS-də faktor dəyərlərinin yaradılması üçün metodlardan biri?",
+    "answer": "Barlett"
+  },
+  {
+    "question": "Faktor dəyərləri nəyə əsaslanır?",
+    "answer": "Faktor yüklərinə"
+  },
+  {
+    "question": "Faktorların izah etdiyi variasiya neçə faizdən yuxarı olarsa yaxşı hesab olunur?",
+    "answer": "50%"
+  },
+  {
+    "question": "Faktor analizində çıxarılan dəyişənin səbəbi?",
+    "answer": "Aşağı communality"
+  },
+  {
+    "question": "Eigenvalue 0.8 olduqda faktorla bağlı qərar?",
+    "answer": "Silinir"
+  },
+  {
+    "question": "Faktor yükləri 0.70 və yuxarı olduqda necə şərh edilir?",
+    "answer": "Güclü əlaqə"
+  },
+  {
+    "question": "Likert tipli maddələr üçün ən uyğun analiz?",
+    "answer": "Faktor analizi"
+  },
+  {
+    "question": "Etibarlılıq analizində correlation matrix nəyi göstərir?",
+    "answer": "Maddələr arası əlaqə"
+  },
+  {
+    "question": "Cronbach Alfa hansı dəyişənlər arasında hesablanır?",
+    "answer": "Maddələr (items)"
+  },
+  {
+    "question": "Cronbach Alfa dəyərinin minimal qəbul edilən həddi?",
+    "answer": "0.70"
+  },
+  {
+    "question": "Faktor analizində qərar vermənin ən çətin mərhələsi?",
+    "answer": "Faktor adlandırılması"
+  },
+  {
+    "question": "SPSS-də Anti-image matrisini necə əldə etmək olur?",
+    "answer": "Descriptives--Anti-image"
+  },
+  {
+    "question": "Faktorlar arasında yüksək korelyasiya tələb edən çevrilmə növü?",
+    "answer": "Direct Oblimin"
+  },
+  {
+    "question": "Faktor yükü üçün ən çox istifadə olunan minimal hədd hansı intervaldadır?",
+    "answer": "0.30 – 0.40"
+  },
+  {
+    "question": "Communality dəyəri 0.20 olan dəyişənlə bağlı qərar?",
+    "answer": "Çıxarılmalıdır"
+  },
+  {
+    "question": "SPSS-də “Rotation” pəncərəsində nə edilir?",
+    "answer": "Faktor çevrilməsi seçilir"
+  },
+  {
+    "question": "SPSS-də faktor analizi hansı menyudadır?",
+    "answer": "Analyze-Data Reduction-Factor"
+  },
+  {
+    "question": "Faktorların adlandırılmasında ən yüksək yüklü dəyişən necə istifadə edilir?",
+    "answer": "Faktorun adı həmin dəyişənə uyğun seçilir"
+  },
+  {
+    "question": "Faktorların adlandırılması nə ilə çətinləşir?",
+    "answer": "Yüklərin bir neçə faktora yayılması"
+  },
+  {
+    "question": "Varimax çevrilməsi hansı tip çevrilməyə aiddir?",
+    "answer": "Ortoqonal"
+  },
+  {
+    "question": "Faktor çevrilməsinin əsas məqsədi nədir?",
+    "answer": "Faktor yüklərinin şərhini asanlaşdırmaq"
+  },
+  {
+    "question": "Scree plot nə üçün istifadə olunur?",
+    "answer": "Düz xəttdən əvvəlki nöqtələr faktor sayını göstərir"
+  },
+  {
+    "question": "KMO < 0.5 olduqda hansı qərar doğrudur?",
+    "answer": "Analiz uyğun deyil"
+  },
+  {
+    "question": "KMO = 0.82 olarsa nəticə necə şərh edilir?",
+    "answer": "Yüksək"
+  },
+  {
+    "question": "Korelyasiya matrisində əmsalların çoxunun ≥ 0.3 olması nə deməkdir?",
+    "answer": "Faktor analizi üçün uyğundur"
+  },
+  {
+    "question": "Faktor analizi aparmaq üçün minimum neçə müşahidə tövsiyə olunur?",
+    "answer": "50"
+  },
+  {
+    "question": "Təsdiqedici faktor analizinin əsas məqsədi nədir?",
+    "answer": "Təklif edilmiş faktor quruluşunu sınamaq"
+  },
+  {
+    "question": "Yüksək R², lakin statistik olaraq əhəmiyyətsiz β nəticəsi hansı problemi göstərə bilər?",
+    "answer": "Multikollinearlıq"
+  },
+  {
+    "question": "SPSS-də “Descriptives” seçimi nə üçün istifadə olunur?",
+    "answer": "Təsviri statistikanı göstərmək"
+  },
+  {
+    "question": "Korrelyasiya və reqressiya arasındakı əsas fərq nədir?",
+    "answer": "Reqressiya səbəb-nəticə əlaqəsini modelləşdirə bilər"
+  },
+  {
+    "question": "Xətti reqressiya modelində xəta terminlərinin orta dəyəri necə olmalıdır?",
+    "answer": "0"
+  },
+  {
+    "question": "Reqressiya modelinin əsas məqsədlərindən biri hansıdır?",
+    "answer": "Asılı dəyişən proqnazlaşdırmaq"
+  },
+  {
+    "question": "Durbin-Watson statistikası nə üçün istifadə olunur?",
+    "answer": "Autokorrelyasiyanı təyin etmək"
+  },
+  {
+    "question": "Xəta terminlərinin korrelyasiyalı olması hansı problemi yaradır?",
+    "answer": "Autokorrelyasiya"
+  },
+  {
+    "question": "“Determinasiya əmsalı” hansı göstəricinin sinonimidir?",
+    "answer": "R²"
+  },
+  {
+    "question": "Reqressiya xəttindən güclü sapmalar nəyi göstərir?",
+    "answer": "Qeyri-xətti əlaqə və ya outlier"
+  },
+  {
+    "question": "Reqressiyada residualların normallığı necə yoxlanılır?",
+    "answer": "Qrafiklərlə"
+  },
+  {
+    "question": "SPSS-də “Confidence intervals 95%” nə üçün istifadə olunur?",
+    "answer": "Β əmsalının etibarlılığını göstərmək"
+  },
+  {
+    "question": "Pearson əmsalının yaxın 1 olması nəyi göstərir?",
+    "answer": "Güclü xətti əlaqə"
+  },
+  {
+    "question": "Scatterplot-da nöqtələr xəttdən ətraf-aralıklı yayılmışsa, bu nə deməkdir?",
+    "answer": "Xətti əlaqə zəifdir"
+  },
+  {
+    "question": "Reqressiyada outlier-lər β əmsalına necə təsir edə bilər?",
+    "answer": "Səhv təxminləri artırar"
+  },
+  {
+    "question": "Heteroskedastiklik daha çox hansı modellərdə rast gəlinir?",
+    "answer": "Xətti modellərdə"
+  },
+  {
+    "question": "Adj-R² nə üçün istifadə edilir?",
+    "answer": "Dəyişənlərin sayını nəzərə alır"
+  },
+  {
+    "question": "Müstəqil dəyişənin təsiri hansı halda “statistik əhəmiyyətli” sayılır?",
+    "answer": "P <_ 0.05"
+  },
+  {
+    "question": "SPSS-də çoxdəyişənli reqressiya hansı bölmədədir?",
+    "answer": "Analyze-Regression-linear"
+  },
+  {
+    "question": "Reqressiya modelində “normality of residuals” niyə vacibdir?",
+    "answer": "Təxminlərin düzgün yerinə yetirilməsi üçün"
+  },
+  {
+    "question": "Reqressiyada outlier ən çox hansı diaqramla aşkaredilir?",
+    "answer": "Scatterplot"
+  },
+  {
+    "question": "R²=0.85 nə deməkdir?",
+    "answer": "Dəyişənlərin 85%-ı izah olunur"
+  },
+  {
+    "question": "Modelin izah gücü hansı göstərici ilə ölçülür?",
+    "answer": "R²"
+  },
+  {
+    "question": "Reqressiya xəttinin yerdəyişməsi nəyə bağlıdır?",
+    "answer": "β0"
+  },
+  {
+    "question": "Reqressiyada t-test hansı parametri yoxlayır?",
+    "answer": "Β əmsallarının əhəmiyyətini"
+  },
+  {
+    "question": "β0 ≈ 0 olması nə deməkdir?",
+    "answer": "X=0 olduqda Y=0"
+  },
+  {
+    "question": "Reqressiya modelində F-test nəyi yoxlayır?",
+    "answer": "Bütün modelin əhəmiyyətini"
+  },
+  {
+    "question": "Sadə xətti reqressiya modelinin qrafiki nədir?",
+    "answer": "Düz xətt"
+  },
+  {
+    "question": "VIF > 10 olarsa hansı nəticə verilir?",
+    "answer": "Multikollinearlıq güclüdür"
+  },
+  {
+    "question": "Reqressiya modelinin xəttiliyi hansı vasitə ilə yoxlanır?",
+    "answer": "Residual plot"
+  },
+  {
+    "question": "Reqressiya modelində β1 nəyin göstəricisidir?",
+    "answer": "Müstəqil dəyişənin təsiri"
+  },
+  {
+    "question": "Korrelyasiya əmsalı mənfi olmasına baxmayaraq hansı mümkün ola bilər?",
+    "answer": "Azalan xətti əlaqə"
+  },
+  {
+    "question": "Korrelyasiya əmsalının mütləq qiyməti artdıqca nə baş verir?",
+    "answer": "Əlaqə güclənir"
+  },
+  {
+    "question": "Korrelyasiya cədvəlində “N” göstəricisi nədir?",
+    "answer": "Müşahidələrin sayı"
+  },
+  {
+    "question": "Pearson korrelyasiya tətbiqi üçün əsas tələb nədir?",
+    "answer": "Metrik dəyişənlər və xətti əlaqə"
+  },
+  {
+    "question": "“Korrelyasiya var, amma səbəb-nəticə yoxdur” ifadəsi hansı anlayışa uyğundur?",
+    "answer": "Supurius korrelyasiya"
+  },
+  {
+    "question": "Reqressiya tənliyində Y = 134.14 + 0.96X ifadəsində 0.96 nədir?",
+    "answer": "Reqressiya əmsalı (slope)"
+  },
+  {
+    "question": "r = 0.639 və p = 0.000 nəticəsi nəyi göstərir?",
+    "answer": "Orta müsbət və əhəmiyyətli əlaqə"
+  },
+  {
+    "question": "“Enter” metodu SPSS-də nə üçün istifadə olunur?",
+    "answer": "Dəyişənləri blok şəklində modelə əlavə edir"
+  },
+  {
+    "question": "Reqressiya modelində R-kvadrat nəyi göstərir?",
+    "answer": "Modelin izah etdiyi variasiya payını"
+  },
+  {
+    "question": "VIF göstəricisinin yüksək olması nə deməkdir?",
+    "answer": "Çoxsaylı əlaqə var"
+  },
+  {
+    "question": "Reqressiyada p-dəyəri 0.55 olan dəyişən üçün hansı nəticə doğrudur?",
+    "answer": "Əhəmiyyətsizdir"
+  },
+  {
+    "question": "Çoxdəyişənli reqressiya neçə müstəqil dəyişənlə qurulabilər?",
+    "answer": "2 və daha çox"
+  },
+  {
+    "question": "Reqressiya modelində sabit kəmiyyət α nəyi göstərir?",
+    "answer": "X=0 olduqda Y-nin dəyərini"
+  },
+  {
+    "question": "ANOVA cədvəlində p < 0.05 olarsa hansı nəticə çıxarılır?",
+    "answer": "Model statistik olaraq əhəmiyyətlidir"
+  },
+  {
+    "question": "Reqressiya modelinin parametrlərinin tapılması üçün əsas metod hansıdır?",
+    "answer": "Ən kiçik kvadratlar metodu"
+  },
+  {
+    "question": "Sadə xətti reqressiyada hansı dəyişənlər olmalıdır?",
+    "answer": "1 asılı 1 müstəqil"
+  },
+  {
+    "question": "Sadə xətti reqressiya modelində xəta hansı simvollagöstərilir?",
+    "answer": "E"
+  },
+  {
+    "question": "Reqressiya modelində meyli (slope) ifadə edən parametr hansıdır?",
+    "answer": "β"
+  },
+  {
+    "question": "Reqressiya analizində “asılı dəyişən” necə adlanır?",
+    "answer": "Y"
+  },
+  {
+    "question": "Korrelyasiya cədvəlində “Sig. (2-tailed)” nəyi göstərir?",
+    "answer": "P-dəyərini"
+  },
+  {
+    "question": "SPSS-də korrelyasiya analizi hansı menyu yolu ilə açılır?",
+    "answer": "Analyze-Correlate-Bivariate"
+  },
+  {
+    "question": "Pearson korrelyasiyası hansı test növünə aiddir?",
+    "answer": "Parametrik"
+  },
+  {
+    "question": "Spearman korrelyasiyası hansı səviyyəli dəyişənlər üçün uyğundur?",
+    "answer": "Ordinal"
+  },
+  {
+    "question": "Korrelyasiya əmsalı hansı münasibəti göstərmir?",
+    "answer": "Əlaqənin səbəb-nəticə olduğunu"
+  },
+  {
+    "question": "Hansı halda korrelyasiya analizi tətbiq olunmamalıdır?",
+    "answer": "Dəyişənlər arasında xətti əlaqə yoxdursa"
+  },
+  {
+    "question": "r = −0.85 dəyəri hansı əlaqəni göstərir?",
+    "answer": "Güclü mənfi"
+  },
+  {
+    "question": "Korrelyasiya əmsalının r = 0 olması nə deməkdir?",
+    "answer": "Heç bir xətti əlaqə yoxdur"
+  },
+  {
+    "question": "Pearson korrelyasiya əmsalı hansı aralıqda dəyişir?",
+    "answer": "(-1:1)"
+  },
+  {
+    "question": "Korrelyasiya hansı növ əlaqəni qiymətləndirir?",
+    "answer": "Xətti əlaqənin gücünü"
+  },
+  {
+    "question": "Nominal və ya ordinal səviyyəli dəyişənlərin əlaqəsini araşdırmaq üçün ən uyğun metod hansıdır?",
+    "answer": "Ki-kvadrat testi"
+  },
+  {
+    "question": "Qrupların ortası deyil, dispersiya fərqləri araşdırılmalıdırsa hansı test uyğundur?",
+    "answer": "Levene testi"
+  },
+  {
+    "question": "ANOVA-da qrupların dispersiyası bərabər deyilsə, hansı variant seçilməlidir?",
+    "answer": "Welch ANOVA"
+  },
+  {
+    "question": "Qeyri-parametrik testlərdə sıralama metodu (rank) nə üçün istifadə olunur?",
+    "answer": "Anormal paylanmanı neytrallaşddırmaq üçün"
+  },
+  {
+    "question": "Parametrik testlərdən istifadə edilməməsinin əsas səbəbi nə ola bilər?",
+    "answer": "Normal paylanma pozulmuşdur"
+  },
+  {
+    "question": "Nominal şkalalı 2 dəyişənin əlaqəsi yoxlanılacaqsa, hansı test istifadə olunur?",
+    "answer": "Chi-square"
+  },
+  {
+    "question": "İki qrup və normal paylanma yoxdur. Hansı test seçilir?",
+    "answer": "Mann-Whitney"
+  },
+  {
+    "question": "Tədqiqatçı üç bölgədə orta gəlirin fərqli olub-olmadığını öyrənmək istəyir. Normal paylanma yoxdur. Hansı test uyğundur?",
+    "answer": "Kruskal-Wallis"
+  },
+  {
+    "question": "Bir tədqiqatda “təhsilin səviyyəsi və siqaret istifadəsi” arasında əlaqə araşdırılır. Hansı test uyğundur?",
+    "answer": "Chi-square müstəqillik testi"
+  },
+  {
+    "question": "Chi-square testində istifadə olunan məlumatlar necə olmalıdır?",
+    "answer": "Qruplaşdırılmış və nominal"
+  },
+  {
+    "question": "Chi-square analizində “expected count” ədədlərinin çox kiçik olması hansı problemi yaradır?",
+    "answer": "Testin etibarsızlığı"
+  },
+  {
+    "question": "Kruskal-Wallis testində H statistikası nəyi ölçür?",
+    "answer": "Qruplararası median fərqlərini"
+  },
+  {
+    "question": "Wilcoxon testində “pozitiv və neqativ ranklar” nəyi göstərir?",
+    "answer": "Artım və azalma istiqamətindəki fərqləri"
+  },
+  {
+    "question": "Qeyri-parametrik testlərin hansı xüsusiyyəti onların nominal və ordinal məlumatlara uyğun edir?",
+    "answer": "Rank (sıralama) istifadə etməsi"
+  },
+  {
+    "question": "Aşağıdakılardan hansı parametrik hipotez testidir?",
+    "answer": "Paired t-test"
+  },
+  {
+    "question": "T-testinin tətbiqində aşağıdakılardan hansının pozulması nəticələri ən çox təsirləndirir?",
+    "answer": "Normal paylanma"
+  },
+  {
+    "question": "ANOVA-da qrupdaxili varians nə üçün istifadə edilir?",
+    "answer": "Hər qrup daxilində dəyişkənliyi ölçmək"
+  },
+  {
+    "question": "ANOVA-da qruplararası varians hansı hallarda yüksək olur?",
+    "answer": "Qruplar arasında fərq böyük olanda"
+  },
+  {
+    "question": "t-testində sərbəstlik dərəcəsi (df) necə müəyyən edilir?",
+    "answer": "n-1"
+  },
+  {
+    "question": "Asılı t-testində fərqlər hansı ölçü üzərində hesablanır?",
+    "answer": "Hər bir fərdin əvvəl-sonra fərqi"
+  },
+  {
+    "question": "Parametrik testlərdən istifadə etməyin əsas səbəbi nədir?",
+    "answer": "Daha yüksək statistik gücə malikdir"
+  },
+  {
+    "question": "Tək nümunə t-testində standart xəta (SE) necə hesablanır?",
+    "answer": "SD/ kök altında n"
+  },
+  {
+    "question": "Parametrik və qeyri-parametrik testlər arasındakı ümumi fərq hansıdır?",
+    "answer": "Parametrik testlər daha çox fərziyyəyə əsaslanır"
+  },
+  {
+    "question": "Qeyri-parametrik testlərin tətbiqi üçün əsas səbəb hansıdır?",
+    "answer": "Normal paylanmanın pozulması"
+  },
+  {
+    "question": "Aşağıdakılardan hansı parametrik test deyil?",
+    "answer": "Mann-Whitney U"
+  },
+  {
+    "question": "Normal paylanma yoxlanılmadan ANOVA aparmaq olarmı?",
+    "answer": "Xeyr, çünki normal paylanma şərtdir"
+  },
+  {
+    "question": "Eyni qrup tələbələrin “imtahandan əvvəl stress” və “imtahandan sonra stress” səviyyəsi müqayisə edilirsə:",
+    "answer": "Wilcoxon"
+  },
+  {
+    "question": "Məlumatlar ordinaldırsa və iki müstəqil qrupun müqayisəsi lazımdırsa, hansı test seçilir?",
+    "answer": "Mann-Whitney U"
+  },
+  {
+    "question": "T-testləri ilə bağlı düzgün ifadə hansıdır?",
+    "answer": "Normal paylanma əsas şərtidir"
+  },
+  {
+    "question": "Qeyri-parametrik testlərin zəif tərəflərindən biri hansıdır?",
+    "answer": "Parametrik testlərə görə daha az gücə malikdir"
+  },
+  {
+    "question": "Chi-square uyğunluq testində “gözlənilən tezlik” nə deməkdir?",
+    "answer": "Modellə nəzərdə tutulan tezlik"
+  },
+  {
+    "question": "Kruskal-Wallis testi neçə qrup üçün tətbiq oluna bilər?",
+    "answer": "3 və daha çox"
+  },
+  {
+    "question": "Mann-Whitney U testinin nəticəsində p < 0.05 olarsa:",
+    "answer": "Fərq əhəmiyyətlidir"
+  },
+  {
+    "question": "Wilcoxon testinin t-testdən fərqli xüsusiyyəti:",
+    "answer": "Rank (sıralama ) istifadə edir"
+  },
+  {
+    "question": "Chi-square müstəqillik testi ən çox hansı tip dəyişənlər üçün uyğundur?",
+    "answer": "Nominal"
+  },
+  {
+    "question": "Kruskal-Wallis testində H0 nəyi bildirir?",
+    "answer": "Qrupların medianları bərabərdir"
+  },
+  {
+    "question": "Wilcoxon testi üçün doğru olan nədir?",
+    "answer": "İki asılı qrup"
+  },
+  {
+    "question": "Mann-Whitney U testinin əsas fərziyyəsi:",
+    "answer": "Qruplar müstəqil olmalıdır"
+  },
+  {
+    "question": "Tukey testi hansı halda tətbiq oluna bilər?",
+    "answer": "ANOVA nəticəsi əhəmiyyətli olduqda"
+  },
+  {
+    "question": "SPSS-də Levene testi nəyə xidmət edir?",
+    "answer": "Homogenlik (bərabər dispersiya) testidir"
+  },
+  {
+    "question": "T-testləri əsasən nəyi müqayisə edir?",
+    "answer": "Ortaları"
+  },
+  {
+    "question": "Müstəqil iki nümunə t-testində aşağıdakılardan hansı səhvdir?",
+    "answer": "Eyni şəxslər hər iki qrupda ola bilər"
+  },
+  {
+    "question": "Asılı iki nümunə t-testində müşahidələr necə olmalıdır?",
+    "answer": "Eyni qrupdan"
+  },
+  {
+    "question": "Aşağıdakılardan hansı tək nümunə t-testinin tətbiq şərtlərinə daxil deyil?",
+    "answer": "İki qrupun olması"
+  },
+  {
+    "question": "Aşağıdakılardan hansı qeyri-parametrik test tələb edir?",
+    "answer": "Normal paylanmış məlumat"
+  }
+]

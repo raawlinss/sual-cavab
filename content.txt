@@ -1,0 +1,588 @@
+[0] Ədədi ortası ən böyük olan sıra hansıdır?
+[1] 34 .60.75.55
+[2] Kiçikdən böyüyə doğru düzülmüş sırada ortada duran ədədi təsviri statistikada necə adlanır?
+[3] Median
+[4] Kodlama ilə bağlı qeyd olunanlardan hansı fikir doğrudur?
+[5] Hamısı
+[6] Hansı bənddə zaman ərzində dəyişəndə baş vərən dəyişməni göstərir?
+[7] Heç biri
+[8] Məlumatların analizi prosesinin birinci mərhələsi hansıdır?
+[9] Məlumata ilkin baxış
+[10] Məlumat analizində mənalı hissələrin adlanması prosesi məzmun analizində hansı konsepsiya ilə ifadə olunur?
+[11] Kodlaşdırma
+[12] ........kəmiyyət tədqiqat metodunun əsas anlayışlarından biridir?
+[13] Etibarlılıq
+[14] Birdən çox məlumat toplama metodundan birlikdə istifadə yanaşması necə adlanır?
+[15] Məlumat müxtəlifliyi
+[16] “7, 11, 23, 11, 7, 22, 29, 11, 17, 42” məlumat çoxluğunun modası qeyd olunanlardan hansıdır?
+[17] 11
+[18] Xülasə şəklində təqdim etmək və yenidən təşkil etmək üçün izləniləcək son addım hansıdır?
+[19] Məlumat analizi
+[20] OSI və OSIR neçənci ildə birləşib Tədqiqat Bütövlüyü Ofisi yaratdı?
+[21] 1992
+[22] Tədqiqat Etikası üzrə Amerika hökumətinin 1-ci təşkilatinin qısa adı necədir?
+[23] OSİ
+[24] Tədqiqat Etikası üzrə Amerika hökumətinin 2-ci təşkilatinin qısa adı necədir?
+[25] OSİR
+[26] Tədqiqat Etikası üzrə Amerika hökumətinin 2-ci təşkilatinin adı nədir?
+[27] Elmi İnteqrasiya Təminatı Ofisi - Office of Scientific Integrity Review
+[28] Avropa Birliyinin Elm, Mühəndislik və İctimai Siyasət Komitəsi neçənci ildən fəaliyyətdədir?
+[29] 1989
+[30] Avropa Birliyinin Elm, Mühəndislik və İctimai Siyasət Komitəsi qısaca necə adlnır?
+[31] COSEPUP
+[32] Hansı təşkilatın münsiflər heyəti tədqiqatın bütövlüyünə təsir edən amilləri müəyyən etmişdir?.
+[33] Elm, Mühəndislik və İctimai Siyasət Komitəsinin (The Committee on Science, Engineering and Public Policy- COSEPUP)
+[34] Tədqiqat Etikası üzrə Amerika hökumətinin 1-ci təşkilatinin adı nədir?
+[35] Elmi Dürüstlük Ofisi (Office of Scientific Integrity)
+[36] Helsinki Bəyannaməsi nə ilə bağlıdır?
+[37] İnsanlar üzərində bio-tibbi tədqiqatların beynəlxalq etik qaydaları (International Ethical Guidelines for Biomedical Research Involving Human Subjects) və
+[38] Nasistlərin apardığı tibbi araşdırmalara cavab olaraq etik qaydalar necə adlanıb?
+[39] Nurenberg qaydalar
+[40] Nasistlərin apardığı tibbi araşdırmalara cavab olaraq neçənci ildə etik qaydalar hazırlanıb?
+[41] 1947
+[42] Robert Kinq Mertonun mənəvi prinsiplərinə göstərilənlərdən hansı aiddir: ( 22,23,24 eyni)
+[43] Kollektivizm, universallıq, təmənnasızlıq, məqsədyönlü skeptiklik
+[44] Göstərilənlərdən hansı Robert Kinq Mertonun mənəvi prinsiplərinə aiddir:
+[45] Göstərilənlərdən hansı Robert Kinq Mertonun mənəvi prinsiplərinə aiddir:
+[46] Benjamin Barberin mənəvi prinsiplərindən biridir: ( 26 eyni)
+[47] Kollektivizm, universallıq, təmənnasızlıq, məqsədyönlü skeptiklik + rasionallıq, emosional neytrallıq
+[48] Benjamin Barberin mənəvi prinsiplərinə aiddir:
+[49] Benjamin Barber neçə mənəvi prinsip əlavə edib?
+[50] 2
+[51] Robert Kinq Merton elmdə neçə mənəvi prinsipə riayət olunmasını vacib hesab edirdi?
+[52] 4
+[53] Tədqiqatın əvvəlində şəxslərə minnətdarlığın bildirilməsi..........
+[54] Elm etikasının ünsürlərindən biridir
+[55] Materiallarla təminatda iştirak tədqiqata həmmüəlliflik hüququnu qazanmaq üçün yetərlidirmi?
+[56] Yetərli deyil
+[57] Texniki dəstəyin göstərilməsi həmmüəlliflik hüququnu qazanmaq üçün yetərsizdirmi?
+[58] Bəli
+[59] Tədqiqata texniki dəstəyin göstərilməsi həmmüəlliflik hüququnu qazanmaq üçün yetərlidirmi?
+[60] Yetərli deyil
+[61] Tədqiqatın maliyyələşdirilməsi həmmüəlliflik hüququnu qazanmaq üçün yetərlidirmi?
+[62] Yetərli deyil
+[63] Tədqiqatın konsepsiyasında Harvard Universiyteti tələblərindən biridir:
+[64] tədqiqat hesabatında (məqalədə, dissertasiyada və s.) hər bir həmmüəllifin intelektual payı (tədqiqatın konsepsiyasında, strukturunda, nəticələrdə və ya onların interpretasiyasında) dəqiq göstərilməlidir.
+[65] Müşahidə metodunun zəif cəhəti qeyd olunanlardan hansıdır?
+[66] Hamısı
+[67] Uğurlu fokus qrupunun yaradılması üçün əsasşərtlər aşağıda qeyd olunanlardan hansıdır?
+[68] Hamısı
+[69] Gizli müşahidəni tədqiqatçını başqa məlumat toplama metodlarından riskli edən amil nədir?
+[70] Hamısı
+[71] Keyfiyyət tədqiqatının ilk xüsusiyyəti hansıdır?
+[72] Hamısı
+[73] Keyfiyyət araşdırmalarının əhəmiyyətinin artmasının səbəblərinə aid oan bənd hansıdır?
+[74] Keyfiyyət araşdırmaları daha ucuz başa gəlir
+[75] İstənilən məlumatı iddia edən şəxsin vəziyyətindən asılı olmayaraq qiymətləndirilmə hansı etik prinsiplərə aiddir?
+[76] Obyektivlik
+[77] Tədqiqat hesabatının hazırlanmasında aydınlıq tələbinin məzmunu hansı bənddə göstərimişdir?
+[78] Yazıda məntiq qanunlarına məntiqi ardıcıllığa riayət edilməsi
+[79] Tədqiqat hesabatının yazılmasında riayət edilməli oan təəbərə aid olmayan bənd hansıdır?
+[80] Zənginlik
+[81] Hansı fikir yaxşı tərtib olunmuş akademik yazının xüsusiyyətini özündə əks etdirmir?
+[82] -  Çox müəllifli olması
+[83] Planlaşdırılmış effektiv yazı göstərilən hansı xüsusiyyətləri özündə cəmləşdirir?
+[84] Hamısı
+[85] Emosional dəyərləndirməyə yol verilmir, tədqiqatın nəticələri dəqiq göstərilir.
+[86] Akademik stil
+[87] Tədqiqat hesabatının yazılmasında hansı tələblərə riayət olunması tövsiyyə edilir?
+[88] Hamısı
+[89] Tədqiqatın metod bölməsi ilə bağlı aşağıdakı hansı fikir doğru deyil?
+[90] Tədqiqatın reallaşması üçun Hipotezlərin müəyyənləşdirilməsi
+[91] Xülasədə aşağıdakı məlumatların hansının göstəriməsinə ehtiyac yoxdur?
+[92] Hansı müəlliflərin nəticələrinden istifadə edilmişdir
+[93] Tədqiqat hesabatının vacib hissələrinə aid olmayanı hansıdır?
+[94] Təqvim plan
+[95] Göstərilən hansı xüsusiyyət "Beyin fırtınası" ilə bağlı deyil?
+[96] Digər müəlliflərlə birgə fəaliyyeti hədəfləməkdədir
+[97] Akademik yazı ilə tədqiqatçı hansı bacarıqları əldə edir?
+[98] Hamısı
+[99] Akademik yazı formatlarının xüsusiyyətləri ilə bağlı əks olunan fikirlərdən hansı doğru deyil?
+[100] Nəticə hissəyə ehtiyac duyulmur
+[101] Orfoqrafiya, üslub və qrammatika qaydalarını gözləməyə o qədər də ehtiyac olmayan yazı növü hansıdır?
+[102] Şəxsi məzmunlu yanaşma
+[103] Akademik yazı ilə şəxsi məzmunlu yazışmanın əsas fərqi nədən ibarətdir?
+[104] Konkret yazı strukturu tələb olunmur
+[105] Asan nümunə kütləsi ilə bağlı aşağıdakı fikirlərdən hansı doğru deyil?
+[106] Hər kəs qoşula bilməz
+[107] Hansı əsas kütlədəki işçilərin sayı nümunə kütləsinin böyüklüyünə bölünür və buradan K meyarı alınır?
+[108] Sistematik nümunə kütləsi
+[109] Nümunə kütləsinin seçilməsinin qeyri-ehtimallı üsullarına aid olan bənd hansıdır?
+[110] Kvota seçmə üsulu
+[111] Hansı nümunə kütləsinin ehtimallara əsaslanan seçmə metodudur?
+[112] Sistematik nümune kütləsi
+[113] Nümunə kütləsinin dizayn prosesinə aid olmayan bənd hansıdır?
+[114] Hipotezininn müəyyən edilməsi
+[115] Nümunə kütləsinin seçimində aşağıdakı meyarlardan hansının istifadə edilməsi tövsiyyə olunmur?
+[116] Qısa ifadə edilməsi imkanı
+[117] Məhdudiyyətlər qoyulmadan müəyyən olunan əsas kütlə necə adlanır?
+[118] İdeal kütlə
+[119] Tədqiqatçının qabiliyyətləri və imkanları kimi meyarlarla məhdudlaşan əsas kütlə hansıdır?
+[120] Real kütlə
+[121] Əsas kütlənin düzgün müəyyən edilməsi nə üçün əhəmiyyətlidir?
+[122] Əsas keyfiyyət meyarlarından biridir
+[123] Nümunə kütləsinin “reprezentativliyi” dedikdə nə başa düşülür?
+[124] Əsas kütləni təmsil etmək gücü
+[125] Əsas kütlə ilə bağlı qeyd olunan hansı fikir doğru deyil?
+[126] Yalnız 1 növü mövcuddur
+[127] Nümunə ölçüsünə təsir edən amillərə aşağıdakılardan hansıları aid edə bilərik?
+[128] Hamısını
+[129] Əldə edilən məlumatların doğruluğunu təmin etmək üçün aşağıdakı hansı şərtlərə riayət etmək lazımdır?
+[130] Hamısını
+[131] 1-7 intervalında olduğu kimi, eyni zamanda (-3) –(+3) olaraq da ölçülə bilər.
+[132] Seantik fərqlilikler şkalası
+[133] Respondentdən bu ifadə və mülahizələrə razılaşma və ya razılaşmama ilə bağlı cavab istənilir.
+[134] Laykert şkalası
+[135] Bu şkalada cavablar söz və ədədlərlə deyil, forma və eskizlə verilir.
+[136] Qrafik şəkilli şkala
+[137] Bu şkalada, respondentlərə 100 bal verilir və xüsusiyyətlər arasında bölüşdürülməsi təklif olunur.
+[138] Sabit toplama şkalası
+[139] Kateqoriyalı şkala ilə bağlı qeyd olunan hansı fikir doğru deyil?
+[140] Cüt şkalaya aiddir
+[141] Göstərilən nümunə hansı şkalaya aiddir? Məhsul alarkən bu xüsusiyyətlərdən hansı daha əhəmiyyətlidir?
+[142] 2li müqayisəli şkala
+[143] Təsadüfi xətanın xüsusiyyətlərinə aid olmayan bənd hansıdır?
+[144] Topladığımız məlumat ölçmək istədiyimiz anlayışı əks etdirmədikde sistematik səhv baş verir
+[145] Ölçmənin etibarlılığı ilə bağlı hansı fikir doğru qeyd olunmamışdır?
+[146] Fərqli şərtlərdə fərqli nəticə verirsə etibarlıdır
+[147] Tədqiqat üçün ən keyfiyyətli informasiya bazasını formalaşdırmağa imkan verən ölçmə səviyyəsi hansıdır?
+[148] Nisbi
+[149] İnterval ölçmə üçün xarakterik olmayan fikiri qeyd edin.
+[150] Xüsusiyyətlərin qeyri-standart ölçü vahidinin mövcudluğunu tələb edir
+[151] ........ dəyişənlər arasında riyazi əlaqələrin tədqiqinə imkanlar yaradır.
+[152] Nisbi
+[153] Ordinal ölçməsinin xüsusiyyətlərinə aid olmayan bənd hansıdır?
+[154] Seçmə amillərində vaciblik dərəcəsinin ortadan qalxması
+[155] Hansı ölçmə səviyyəsinə aiddir?
+[156] Nominal
+[157] Tədqiqat metodları kontekstində mövcud olan ölçmə növlərinə aid olmayan bənd hansıdır?
+[158] Kateqoriyalı
+[159] Təbii müşahidənin xüsusiyyətlərinə aid olmayan bənd hansıdır?
+[160] Tədqiqatçı müşahidə olunacaq vəziyyət yaradır ve subyektlərə etməli olduqları işi izah edir
+[161] Bu metod müsahibə götürmək təcrübəsi az olan tədqiqatçılar üçün daha yararlıdır.
+[162] Formal
+[163] Ümumi bir sahədə olan məlumatları açıqlamaq müsahibənin hansı növünə aiddir?
+[164] Qeyri- rəsmi müsahibələr
+[165] Müsahibənin üstün cəhətərin aid olmayan bənd hansıdır?
+[166] Vaxt azlığı
+[167] Müsahibə metodunun ən zəif tərəfi nədir?
+[168] Subyektivliyin ve qərəzin yüksəlməsi ehtimalı
+[169] Mövcud Məlumatların mənfi cəhətlərinə aid olan bənd hansıdır?
+[170] Hamısına aiddir
+[171] Xarici məlumat mənbələri ilə bağlı qeyd olunan fikirdən hansı doğru deyil?
+[172] İstənilən mövzu üzre istifadəyə tam yararlı olurlar
+[173] Təşkiatın daxili məumat mənbələrinə hansı aid deyil?
+[174] Beynəlxalq internet resursları
+[175] Mövcud məlumatların etibarlılığını yoxlamaq üçün cavablandırılmalı olan suallara aid olmayan bənd hasıdır?
+[176] İlin məlumatların toplanmasının dəstəklənməsi
+[177] Mövcud məlumatların mənfi cəhətinə aid olmayan bənd hansıdır?
+[178] Bir qayda olaraq yeni məlumatlardır
+[179] Tədqiqat planında cavabandırılması zəruri olmayan sual hansıdır?
+[180] Hansı nəşriyyatda dərc olunacaq
+[181] İlkin məlumatların üstün cəhətlərindən biri doğru qeyd olunmamışdır?
+[182] Məlumat rəqiblərdən gizlin saxlanılır
+[183] Məlumat mənbələri ilə bağlı qeyd olunan fikirlərdən hansı doğru deyildir?
+[184] Yalnız 1 metoddan istifade etməlidi
+[185] Mənbələrin hazırlanması zamanı ən çox hansı məqamlara diqqət etmək lazımdır?
+[186] Hamısına
+[187] Tənqidi mənbə araşdırması ilə bağlı aşağıdakı fikirlərdən hansı doğru deyil?
+[188] Yalnız doktorantura mərhələsində başlanılır
+[189] Keşfedici araşdırmalar dedikdə qeyd olunan fikirlərdən hansı başa düşülməkdədir?
+[190] Mənbələrin ətraflı araşdırılması müzakirə aparılması
+[191] Eksperimental tədqiqatla bağlı qeyd olunan fikirlərdən hansı doğru deyildir?
+[192] Nəticəsi empirik şəkildə sınanmaya bilər
+[193] Şərhi yanaşma ilə bağlı hansı fikir doğrudur?
+[194] İnsanların həqiqətləri anlamağa çalışması
+[195] Hipotezin növləri ilə bağlı hansı fikir doğru deyildir?
+[196] Mütleq doğrulanmalıdır
+[197] Hipotezin xüsusiyyətləri hansı bənddə doğru qeyd olunmuşdur?
+[198] Hamısı
+[199] Hipotezlə bağlı qeyd olunan fikirlərdən hansı doğru deyilir?
+[200] Arqumentlə əsaslandırılmasına və sınaqdan keçirilməsinə ehtiyac duyulmaması
+[201] Mənbələrin araşdırılması üçün ümümi yanaşmalardan hansı doğru deyil?
+[202] Müzakirəyə ehtiyac duyulmadan Metodun qəbul edilməsi
+[203] Ədəbiyyatın nəzərdən keçirilməsi ilə bağlı qeyd olunan fikirlərdən hansı doğru deyil?
+[204] Elmi tənqidi inkar edir
+[205] Aşağıda qeyd olunlardan hansı problemin həll edilməsi üçün istifadə edilmiş yanaşmalar barədə təsəvvürü formalaşdırır?
+[206] Tədqiqat strategiyası
+[207] Ədəbiyyat araşdırmasının əsas məqsədi nədir?
+[208] Məlumat əldə etmək
+[209] Tədqiqat təklifinin məzmununa aid olan bənd hansıdır?
+[210] Hamısı
+[211] Tədqiqatın məqsədini ifadə edərkən istifadə olunması tövsiyyə edilməyən bənd hansıdır?
+[212] Nəzəriyyənin təsdiqi və ya inkarı üçün yeni faktlar tapmaq
+[213] Tədqiqat mövzusunun müəyyənləşdirilməsi zamanı yoxlama sualları siyahısına daxil olmayan bənd hansıdır?
+[214] Ahəng qanuna riayət olunur mu
+[215] Tədqiqatın keyfiyyət meyarlarına aid olmayan bənd hansıdır?
+[216] Tədqiqatçının qabiliyyət ve imkanlarının uyğunluqu
+[217] Tədqiqat mövzusunun dəqiqləşdirilməsində istifadə olunan meyarlara aid olan bənd hansıdır?
+[218] Hamısı
+[219] Tədqiqat mövzusunun müəyyən ediməsində tədqiqatçının hansı xüsusiyyəti əhəmiyyət kəsb edir?
+[220] Tədqiqatçının elmi maraq dairəsi
+[221] Sistemli məlumat toplama və analiz prosesi elmdə necə adlanır?
+[222] Tədqiqat aparmaq
+[223] Tədqiqat prosesində öndə gələn mərhələ hansı bənddə göstərilmişdir?
+[224] Məqsədin müəyyənləşdirilməsi
+[225] Elmi tədqiqatın təsnifat əamətlərinə aid omayan bənd hansıdır?
+[226] Aktuallığına görə
+[227] Tədqiqat metodu seçimində cavablandırılacaq suallara aid olmayan bənd hansıdır?
+[228] Məlumatları hardan tapacaqsız
+[229] Hansı bənddə tədqiqatçının motivasiyası doğru qeyd olunmamışdır?
+[230] Həll olunmamış elm problemlerinin həllindəki çətinliklərlə üzləşmək arzusu
+[231] Deduksiya hansı elmi xüsusiyyətləri özündə cəmləşdirir?
+[232] Ümumidən xüsusiyə aparılır
+[233] ....... tədqiqatçının öyrəndiyi dəyişənlər, hadisələr, proseslər və digərləri arasında əlaqələrin mövcudluğudur
+[234] Hipotez
+[235] Tədqiqat prosesi ilə bağlı qeyd olunan fikirlərdən hansı doğru deyil?
+[236] Kəmiyyətin keyfiyyətə çevrilməsi prosesidir
+[237] .......... fəlsəfənin alt sahələrindən biri olaraq araşdırmalarda dəyərlərin rolunu tədqiq edir. Boşluğu doldurun.
+[238] Aksiologiya
+[239] Subyektivizm ilə bağlı qeyd olunan fikirlərdən biri doğru deyildir?
+[240] Gərçəklik obyektiv varlıqdır sosial aktyor olan insandan müstəqildir
+[241] İnduksiya metodunun müəllifi aşağıda adları qeyd olunanlardan kim hesab olunmaqdadır?
+[242] Aristotel
+[243] ......... adlanan düşüncə cərəyanı ağlı gerçək məlumat qaynağı olaraq görür. Boşluğu doldurun.
+[244] Rasionalizm
+[245] Post-Pozitivist elmi yanaşmanın xüsusiyyətlərindən hansı doğru qeyd olunmamışdır?
+[246] Elmi nəzəriyyənin əsas fərziyyələri empirik şəkildə sınananmaya bilər
+[247] Pozitivist elmin əsas fərziyyələri ilə bağlı qeyd olunan fikirlərdən hansı doğru deyildir?
+[248] Təkliflərin tutarlı arqumentlərlə əsaslandırılmasına  və sınaqdan keçirilməməsi
+[249] Karl Popper`ın Yanlışlıq prinsipinin fokuslandığı əsas fikir qeyd olunanlardan hansıdır?
+[250] Elm həqiqətlər barədə məlumatların toplanması ilə deyil, yanlışların aradan qaldırılması ilə inkişaf edir
+[251] Sosial elmər ilə bağlı qeyd olunan fikirlərdən hansı doğru deyildir?
+[252] Təkliflərin tutarlı arqumentlərlə əsaslandırılmasına və sınaqdan keçirilməsinə ehtiyac duyulmaması
+[253] Sosial elmlərin inkişafı hansı əsrə uyğun gəlməkdədir?
+[254] XVIII
+[255] Elm tarixinin diqqətini yönəltdiyi məqamlardan biri doğru qeyd olunmamışdır?
+[256] Əldə edilmiş nəticələrin müxtəlifliyini qoruyub saxlamaq
+[257] Elm sahələrinin cavab verməli olduğu meyarlardan hansı fikir doğru deyildir?
+[258] Elm tənqidi inkar edir
+[259] Elm tarixinin diqqət göstərdiyi məqamlar ilə bağlı qeyd olunan fikirlərdən hansı doğrudur?
+[260] Hamısı
+[261] Elmin mahiyyəti ilə bağlı qeyd olunan fikirlərdən hansı doğrudur?
+[262] Elmi bilik insanlarda gerçəklik barədə etibarlı təsəvvürləri formalaşdıra bilən institutdur.
+[263] Faktor analizindən sonra qurulmuş faktorların daha yüksək ranqlı göstərilməsinin səbəbi?
+[264] Yüksək yüklərə malik olması
+[265] Factor scores nəyə əsasən yaradılır?
+[266] Faktor yükləri + dəyişən dəyərləri
+[267] Maddələr arası korelyasiya çox yüksək olarsa (0.9+)…
+[268] Maddələr təkrarlana bilər
+[269] Maddələrin çox korrelyasiyalı olması hansı problemi yarada bilər?
+[270] Multikollinear
+[271] Dəyişənlərin sayının artması KMO-ya necə təsir edir?
+[272] Artıra bilər
+[273] Nümunə sayı çox olduqda KMO necə dəyişir?
+[274] Arta bilər
+[275] Faktor yükləri ilə kommunallıq arasında əlaqə?
+[276] Kommunallıq yüklərin kvadratlarının cəmidir
+[277] Korelyasiya matrisinin determinantı 0-a yaxınsa…
+[278] Multikollinear mümkündür
+[279] Müşahidə sayı çox olduqda faktor analizi…
+[280] Daha etibarlı olur
+[281] Kaiser normalizasiya nə üçündür?
+[282] Rotasiyanın sabitliyini artırmaq
+[283] Oblique rotasiyada faktorlar necə olur?
+[284] Korrelyasiyalı ola bilər
+[285] Ortoqonal rotasiyada faktorlar necə olur?
+[286] Bir-birindən asılı deyil
+[287] SPSS-də faktor dəyərlərinin yaradılması üçün metodlardan biri?
+[288] Barlett
+[289] Faktor dəyərləri nəyə əsaslanır?
+[290] Faktor yüklərinə
+[291] Faktorların izah etdiyi variasiya neçə faizdən yuxarı olarsa yaxşı hesab olunur?
+[292] 50%
+[293] Faktor analizində çıxarılan dəyişənin səbəbi?
+[294] Aşağı communality
+[295] Eigenvalue 0.8 olduqda faktorla bağlı qərar?
+[296] Silinir
+[297] Faktor yükləri 0.70 və yuxarı olduqda necə şərh edilir?
+[298] Güclü əlaqə
+[299] Likert tipli maddələr üçün ən uyğun analiz?
+[300] Faktor analizi
+[301] Etibarlılıq analizində “Inter-item correlation” çox aşağıdırsa…
+[302] Maddələr bir-biri ilə əlaqəsizdir
+[303] Etibarlılıq analizində correlation matrix nəyi göstərir?
+[304] Maddələr arası əlaqə
+[305] Cronbach Alfa hansı dəyişənlər arasında hesablanır?
+[306] Maddələr (items)
+[307] Cronbach Alfa dəyərinin minimal qəbul edilən həddi?
+[308] 0.70
+[309] Faktor analizində qərar vermənin ən çətin mərhələsi?
+[310] Faktor adlandırılması
+[311] Faktor yükləri çox faktora yayılmışsa…
+[312] Şərh çətinləşir
+[313] Bartlett testi əhəmiyyətli çıxarsa (p < 0.05)…
+[314] Faktor analizi uyğundur
+[315] SPSS-də Anti-image matrisini necə əldə etmək olur?
+[316] Descriptives--Anti-image
+[317] Faktorlar arasında yüksək korelyasiya tələb edən çevrilmə növü?
+[318] Direct Oblimin
+[319] Faktor yükü üçün ən çox istifadə olunan minimal hədd hansı intervaldadır?
+[320] 0.30 – 0.40
+[321] Communality dəyəri 0.20 olan dəyişənlə bağlı qərar?
+[322] Çıxarılmalıdır
+[323] SPSS-də “Rotation” pəncərəsində nə edilir?
+[324] Faktor çevrilməsi seçilir
+[325] SPSS-də faktor analizi hansı menyudadır?
+[326] Analyze-Data Reduction-Factor
+[327] Faktorların adlandırılmasında ən yüksək yüklü dəyişən necə istifadə edilir?
+[328] Faktorun adı həmin dəyişənə uyğun seçilir
+[329] Faktorların adlandırılması nə ilə çətinləşir?
+[330] Yüklərin bir neçə faktora yayılması
+[331] Faktor çevrilməsi aparılmadıqda nə baş verə bilər?
+[332] Varimax çevrilməsi hansı tip çevrilməyə aiddir?
+[333] Ortoqonal
+[334] Faktor çevrilməsinin əsas məqsədi nədir?
+[335] Faktor yüklərinin şərhini asanlaşdırmaq
+[336] Scree plot nə üçün istifadə olunur?
+[337] Düz xəttdən əvvəlki nöqtələr faktor sayını göstərir
+[338] Kaiser kriteriyasına görə faktorlar necə seçilir?
+[339] KMO < 0.5 olduqda hansı qərar doğrudur?
+[340] Analiz uyğun deyil
+[341] KMO = 0.82 olarsa nəticə necə şərh edilir?
+[342] Yüksək
+[343] Anti-image diagonal dəyəri 0.5-dən kiçik olarsa…
+[344] Dəyişən çıxarılmalıdır
+[345] Korelyasiya matrisində əmsalların çoxunun ≥ 0.3 olması nə deməkdir?
+[346] Faktor analizi üçün uyğundur
+[347] Faktor analizi aparmaq üçün minimum neçə müşahidə tövsiyə olunur?
+[348] 50
+[349] Təsdiqedici faktor analizinin əsas məqsədi nədir?
+[350] Təklif edilmiş faktor quruluşunu sınamaq
+[351] Yüksək R², lakin statistik olaraq əhəmiyyətsiz β nəticəsi hansı problemi göstərə bilər?
+[352] Multikollinearlıq
+[353] SPSS-də “Descriptives” seçimi nə üçün istifadə olunur?
+[354] Təsviri statistikanı göstərmək
+[355] Korrelyasiya və reqressiya arasındakı əsas fərq nədir?
+[356] Reqressiya səbəb-nəticə əlaqəsini modelləşdirə bilər
+[357] Xətti reqressiya modelində xəta terminlərinin orta dəyəri necə olmalıdır?
+[358] 0
+[359] Reqressiya modelinin əsas məqsədlərindən biri hansıdır?
+[360] Asılı dəyişən proqnazlaşdırmaq
+[361] Durbin-Watson statistikası nə üçün istifadə olunur?
+[362] Autokorrelyasiyanı təyin etmək
+[363] Xəta terminlərinin korrelyasiyalı olması hansı problemi yaradır?
+[364] Autokorrelyasiya
+[365] Modeldə yalnız bir dəyişən statistik olaraq əhəmiyyətlidirsə…
+[366] Digərləri çıxarıla bilər
+[367] “Determinasiya əmsalı” hansı göstəricinin sinonimidir?
+[368] R²
+[369] Reqressiya xəttindən güclü sapmalar nəyi göstərir?
+[370] Qeyri-xətti əlaqə və ya outlier
+[371] Reqressiyada residualların normallığı necə yoxlanılır?
+[372] Qrafiklərlə
+[373] SPSS-də “Confidence intervals 95%” nə üçün istifadə olunur?
+[374] Β əmsalının etibarlılığını göstərmək
+[375] Reqressiyada sabit dəyərin (β0) p-dəyəri böyükdürsə…
+[376] Sabit modeldən çıxarıla bilər
+[377] Pearson əmsalının yaxın 1 olması nəyi göstərir?
+[378] Güclü xətti əlaqə
+[379] Scatterplot-da nöqtələr xəttdən ətraf-aralıklı yayılmışsa, bu nə deməkdir?
+[380] Xətti əlaqə zəifdir
+[381] Reqressiyada outlier-lər β əmsalına necə təsir edə bilər?
+[382] Səhv təxminləri artırar
+[383] Heteroskedastiklik daha çox hansı modellərdə rast gəlinir?
+[384] Xətti modellərdə
+[385] Adj-R² nə üçün istifadə edilir?
+[386] Dəyişənlərin sayını nəzərə alır
+[387] Müstəqil dəyişənin təsiri hansı halda “statistik əhəmiyyətli” sayılır?
+[388] P <_ 0.05
+[389] SPSS-də çoxdəyişənli reqressiya hansı bölmədədir?
+[390] Analyze-Regression-linear
+[391] Reqressiya modelində “normality of residuals” niyə vacibdir?
+[392] Təxminlərin düzgün yerinə yetirilməsi üçün
+[393] Reqressiyada outlier ən çox hansı diaqramla aşkaredilir?
+[394] Scatterplot
+[395] R²=0.85 nə deməkdir?
+[396] Dəyişənlərin 85%-ı izah olunur
+[397] Modelin izah gücü hansı göstərici ilə ölçülür?
+[398] R²
+[399] Reqressiya xəttinin yerdəyişməsi nəyə bağlıdır?
+[400] β0
+[401] Reqressiyada t-test hansı parametri yoxlayır?
+[402] Β əmsallarının əhəmiyyətini
+[403] β0 ≈ 0 olması nə deməkdir?
+[404] X=0 olduqda Y=0
+[405] Reqressiya modelində F-test nəyi yoxlayır?
+[406] Bütün modelin əhəmiyyətini
+[407] Sadə xətti reqressiya modelinin qrafiki nədir?
+[408] Düz xətt
+[409] VIF > 10 olarsa hansı nəticə verilir?
+[410] Multikollinearlıq güclüdür
+[411] Reqressiya modelinin xəttiliyi hansı vasitə ilə yoxlanır?
+[412] Residual plot
+[413] Reqressiya modelində β1 nəyin göstəricisidir?
+[414] Müstəqil dəyişənin təsiri
+[415] Korrelyasiya əmsalı mənfi olmasına baxmayaraq hansı mümkün ola bilər?
+[416] Azalan xətti əlaqə
+[417] Korrelyasiya əmsalının mütləq qiyməti artdıqca nə baş verir?
+[418] Əlaqə güclənir
+[419] Korrelyasiya cədvəlində “N” göstəricisi nədir?
+[420] Müşahidələrin sayı
+[421] Spearman korrelyasiyası nəyə əsaslanır?
+[422] Pearson korrelyasiya tətbiqi üçün əsas tələb nədir?
+[423] Metrik dəyişənlər və xətti əlaqə
+[424] “Korrelyasiya var, amma səbəb-nəticə yoxdur” ifadəsi hansı anlayışa uyğundur?
+[425] Supurius korrelyasiya
+[426] Bir reqressiya modelində ən böyük β əmsalına malik dəyişən nə deməkdir?
+[427] Reqressiya tənliyində Y = 134.14 + 0.96X ifadəsində 0.96 nədir?
+[428] Reqressiya əmsalı (slope)
+[429] r = 0.639 və p = 0.000 nəticəsi nəyi göstərir?
+[430] Orta müsbət və əhəmiyyətli əlaqə
+[431] “Enter” metodu SPSS-də nə üçün istifadə olunur?
+[432] Dəyişənləri blok şəklində modelə əlavə edir
+[433] Reqressiya modelində R-kvadrat nəyi göstərir?
+[434] Modelin izah etdiyi variasiya payını
+[435] VIF göstəricisinin yüksək olması nə deməkdir?
+[436] Çoxsaylı əlaqə var
+[437] Reqressiyada p-dəyəri 0.55 olan dəyişən üçün hansı nəticə doğrudur?
+[438] Əhəmiyyətsizdir
+[439] Çoxdəyişənli reqressiya neçə müstəqil dəyişənlə qurulabilər?
+[440] 2 və daha çox
+[441] Reqressiya modelində sabit kəmiyyət α nəyi göstərir?
+[442] X=0 olduqda Y-nin dəyərini
+[443] ANOVA cədvəlində p < 0.05 olarsa hansı nəticə çıxarılır?
+[444] Model statistik olaraq əhəmiyyətlidir
+[445] SPSS-də sadə xətti reqressiya hansı yolla açılır?
+[446] Reqressiya modelinin parametrlərinin tapılması üçün əsas metod hansıdır?
+[447] Ən kiçik kvadratlar metodu
+[448] Sadə xətti reqressiyada hansı dəyişənlər olmalıdır?
+[449] 1 asılı 1 müstəqil
+[450] Sadə xətti reqressiya modelində xəta hansı simvollagöstərilir?
+[451] E
+[452] Reqressiya modelində meyli (slope) ifadə edən parametr hansıdır?
+[453] β
+[454] Reqressiya analizində “asılı dəyişən” necə adlanır?
+[455] Y
+[456] Korrelyasiya cədvəlində “Sig. (2-tailed)” nəyi göstərir?
+[457] P-dəyərini
+[458] SPSS-də korrelyasiya analizi hansı menyu yolu ilə açılır?
+[459] Analyze-Correlate-Bivariate
+[460] Pearson korrelyasiyası hansı test növünə aiddir?
+[461] Parametrik
+[462] Spearman korrelyasiyası hansı səviyyəli dəyişənlər üçün uyğundur?
+[463] Ordinal
+[464] Korrelyasiya əmsalı hansı münasibəti göstərmir?
+[465] Əlaqənin səbəb-nəticə olduğunu
+[466] Hansı halda korrelyasiya analizi tətbiq olunmamalıdır?
+[467] Dəyişənlər arasında xətti əlaqə yoxdursa
+[468] r = −0.85 dəyəri hansı əlaqəni göstərir?
+[469] Güclü mənfi
+[470] Korrelyasiya əmsalının r = 0 olması nə deməkdir?
+[471] Heç bir xətti əlaqə yoxdur
+[472] Pearson korrelyasiya əmsalı hansı aralıqda dəyişir?
+[473] (-1:1)
+[474] Korrelyasiya hansı növ əlaqəni qiymətləndirir?
+[475] Xətti əlaqənin gücünü
+[476] Nominal və ya ordinal səviyyəli dəyişənlərin əlaqəsini araşdırmaq üçün ən uyğun metod hansıdır?
+[477] Ki-kvadrat testi
+[478] Qrupların ortası deyil, dispersiya fərqləri araşdırılmalıdırsa hansı test uyğundur?
+[479] Levene testi
+[480] ANOVA-da qrupların dispersiyası bərabər deyilsə, hansı variant seçilməlidir?
+[481] Welch ANOVA
+[482] Qeyri-parametrik testlərdə sıralama metodu (rank) nə üçün istifadə olunur?
+[483] Anormal paylanmanı neytrallaşddırmaq üçün
+[484] Parametrik testlərdən istifadə edilməməsinin əsas səbəbi nə ola bilər?
+[485] Normal paylanma pozulmuşdur
+[486] Nominal şkalalı 2 dəyişənin əlaqəsi yoxlanılacaqsa, hansı test istifadə olunur?
+[487] Chi-square
+[488] İki qrup və normal paylanma yoxdur. Hansı test seçilir?
+[489] Mann-Whitney
+[490] Təlimin təsiri ölçülür, eyni işçilərin “təlimdən əvvəl” və “sonra” balları müqayisə olunur. Normal paylanma yoxdur.
+[491] Wilcoxon
+[492] Tədqiqatçı üç bölgədə orta gəlirin fərqli olub-olmadığını öyrənmək istəyir. Normal paylanma yoxdur. Hansı test uyğundur?
+[493] Kruskal-Wallis
+[494] Bir tədqiqatda “təhsilin səviyyəsi və siqaret istifadəsi” arasında əlaqə araşdırılır. Hansı test uyğundur?
+[495] Chi-square müstəqillik testi
+[496] Mann-Whitney testinin tətbiqində ranklar necə təyin edilir?
+[497] Chi-square testində istifadə olunan məlumatlar necə olmalıdır?
+[498] Qruplaşdırılmış və nominal
+[499] Chi-square analizində “expected count” ədədlərinin çox kiçik olması hansı problemi yaradır?
+[500] Testin etibarsızlığı
+[501] Kruskal-Wallis testində H statistikası nəyi ölçür?
+[502] Qruplararası median fərqlərini
+[503] Wilcoxon testində “pozitiv və neqativ ranklar” nəyi göstərir?
+[504] Artım və azalma istiqamətindəki fərqləri
+[505] Qeyri-parametrik testlərin hansı xüsusiyyəti onların nominal və ordinal məlumatlara uyğun edir?
+[506] Rank (sıralama) istifadə etməsi
+[507] Aşağıdakılardan hansı parametrik hipotez testidir?
+[508] Paired t-test
+[509] T-testinin tətbiqində aşağıdakılardan hansının pozulması nəticələri ən çox təsirləndirir?
+[510] Normal paylanma
+[511] ANOVA-da qrupdaxili varians nə üçün istifadə edilir?
+[512] Hər qrup daxilində dəyişkənliyi ölçmək
+[513] ANOVA-da qruplararası varians hansı hallarda yüksək olur?
+[514] Qruplar arasında fərq böyük olanda
+[515] t-testində sərbəstlik dərəcəsi (df) necə müəyyən edilir?
+[516] n-1
+[517] Asılı t-testində fərqlər hansı ölçü üzərində hesablanır?
+[518] Hər bir fərdin əvvəl-sonra fərqi
+[519] Parametrik testlərdən istifadə etməyin əsas səbəbi nədir?
+[520] Daha yüksək statistik gücə malikdir
+[521] Tək nümunə t-testində standart xəta (SE) necə hesablanır?
+[522] SD/ kök altında n
+[523] Parametrik və qeyri-parametrik testlər arasındakı ümumi fərq hansıdır?
+[524] Parametrik testlər daha çox fərziyyəyə əsaslanır
+[525] Qeyri-parametrik testlərin tətbiqi üçün əsas səbəb hansıdır?
+[526] Normal paylanmanın pozulması
+[527] Aşağıdakılardan hansı parametrik test deyil?
+[528] Mann-Whitney U
+[529] Normal paylanma yoxlanılmadan ANOVA aparmaq olarmı?
+[530] Xeyr, çünki normal paylanma şərtdir
+[531] Eyni qrup tələbələrin “imtahandan əvvəl stress” və “imtahandan sonra stress” səviyyəsi müqayisə edilirsə:
+[532] Wilcoxon
+[533] Məlumatlar ordinaldırsa və iki müstəqil qrupun müqayisəsi lazımdırsa, hansı test seçilir?
+[534] Mann-Whitney U
+[535] T-testləri ilə bağlı düzgün ifadə hansıdır?
+[536] Normal paylanma əsas şərtidir
+[537] Qeyri-parametrik testlərin zəif tərəflərindən biri hansıdır?
+[538] Parametrik testlərə görə daha az gücə malikdir
+[539] Chi-square uyğunluq testində “gözlənilən tezlik” nə deməkdir?
+[540] Modellə nəzərdə tutulan tezlik
+[541] Kruskal-Wallis testi neçə qrup üçün tətbiq oluna bilər?
+[542] 3 və daha çox
+[543] Mann-Whitney U testinin nəticəsində p < 0.05 olarsa:
+[544] Fərq əhəmiyyətlidir
+[545] Wilcoxon testinin t-testdən fərqli xüsusiyyəti:
+[546] Rank (sıralama ) istifadə edir
+[547] Chi-square müstəqillik testi ən çox hansı tip dəyişənlər üçün uyğundur?
+[548] Nominal
+[549] Kruskal-Wallis testində H0 nəyi bildirir?
+[550] Qrupların medianları bərabərdir
+[551] Wilcoxon testi üçün doğru olan nədir?
+[552] İki asılı qrup
+[553] Mann-Whitney U testinin əsas fərziyyəsi:
+[554] Qruplar müstəqil olmalıdır
+[555] Tukey testi hansı halda tətbiq oluna bilər?
+[556] ANOVA nəticəsi əhəmiyyətli olduqda
+[557] SPSS-də Levene testi nəyə xidmət edir?
+[558] Homogenlik (bərabər dispersiya) testidir
+[559] T-testləri əsasən nəyi müqayisə edir?
+[560] Ortaları
+[561] Müstəqil iki nümunə t-testində aşağıdakılardan hansı səhvdir?
+[562] Eyni şəxslər hər iki qrupda ola bilər
+[563] Asılı iki nümunə t-testində müşahidələr necə olmalıdır?
+[564] Eyni qrupdan
+[565] Aşağıdakılardan hansı tək nümunə t-testinin tətbiq şərtlərinə daxil deyil?
+[566] İki qrupun olması
+[567] Aşağıdakılardan hansı qeyri-parametrik test tələb edir?
+[568] Normal paylanmış məlumat
+[569] Qeyri-parametrik testlərdən hansı medianlara əsaslanır?
+[570] Aşağıdakı situasiyalardan hansında Mann-Whitney U testi istifadə edilə bilər?
+[571] Ki-Kare uyğunluq testinin əsas məqsədi nədir?
+[572] Ki-Kare müstəqillik testi hansı məlumatlara tətbiq edilir?
+[573] Kruskal-Wallis testi hansı parametrik testin alternatividir?
+[574] Kruskal–Wallis testi neçə qrup üçün istifadə edilə bilər?
+[575] Mann-Whitney U testi hansı hallarda istifadə olunur?
+[576] Wilcoxon testi hansı parametrik testin qeyri-parametrik alternatividir?
+[577] Qeyri-parametrik testlərin parametrik testlərdən əsas üstünlüyü nədir?
+[578] T-testində p > 0.05 olarsa, hansı nəticə çıxarılır?
+[579] Parametrik testlər hansı tip şkalaya əsaslanan məlumatlara tətbiq oluna bilər?
+[580] ANOVA əhəmiyyətli çıxdıqdan sonra hansı test tətbiq edilməlidir?
+[581] ANOVA nəticəsində p < 0.05 çıxarsa, hansı nəticə doğrudur?
+[582] ANOVA testində H0 hipotezi nəyi ifadə edir?
+[583] Levene testi t-testində hansı məqsədlə istifadə olunur?
+[584] Aşağıdakılardan hansı asılı iki nümunə t-testinin tətbiq olunduğu situasiyadır?
+[585] İki müstəqil nümunəli t-testinin tətbiqi üçün şərtlərdən biri hansıdır?
+[586] Aşağıdakılardan hansı tək nümunə t-testinin məqsədini ən doğru ifadə edir?
+[587] T-testinin parametrik test kimi istifadə olunması üçün əsas şərtlərdən biri hansıdır?
